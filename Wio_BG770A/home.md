@@ -61,6 +61,9 @@ Wio BG770Aは、**低消費電力セルラーIoTデバイス開発ボード**で
     * [Qiita . Wio BG770Aの電池残量取得！Groveコネクタ化で拡張性アップ](https://qiita.com/yukima77/items/9028d42e4987676bfd6e) . yukima77
     * [Qiita . Wio BG770AでEnOceanセンサのデータをSORACOMに送ってみた](https://qiita.com/yukima77/items/51291e5e881953e3287c) . yukima77
     * [Qiita . Wio BG770AでWaveshare製1.9インチI2C電子ペーパーモジュールを動かしてみた](https://qiita.com/yukima77/items/3d4cbcd51b32f4008f20) . yukima77
+    * [Qiita . Slackでメンションされたらパトライトが光る！Grove IoT スターターキット（Wio BG770A）で作る「気づける」通知灯](https://qiita.com/nagomasa/items/9bdc249c3df0abbc60da) . nagomasa
+    * [Qiita . Wio BG770A を Zephyr で使い倒す 〜PPP ドライバは AI 製〜](https://qiita.com/Plemling138/items/e4fc4413c3bf69860233) . Plemling138
+    * [Grove IoT スターターキット for SORACOM を Zephyr で MCP サーバにする 〜AI が作って、AI が使う〜](https://qiita.com/Plemling138/items/6a2cd58ce29c8f562101) . Plemling138
 * 動画
     * [YouTube . Seeed Studio新製品 Wio BG770Aを徹底解説。仕様や使い勝手、開発秘話など盛りだくさん！ [IBUKA LAB 025]](https://www.youtube.com/watch?v=8g5Je8jlzi8) . IBUKA LAB.
 * 資料
